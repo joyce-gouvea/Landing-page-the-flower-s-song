@@ -452,8 +452,8 @@ header{
 }
 
 .lightbox-content{
-  max-width: 45%;
-  height: 50%;
+  max-width: 50%;
+  height: 55%;
 }
 
 .lightbox-close{
@@ -619,9 +619,8 @@ textarea.form-user-info{
   }
 
   .lightbox-content{
-    max-width: 50%;
-    height: 60%;
-    border: 5px solid black;
+    max-width: 45%;
+    height: 50%;
   }
 
   
@@ -632,8 +631,8 @@ textarea.form-user-info{
   :root{
     --font-size-m: 1.2rem;
     --font-size-l: 1.3rem;
-    --font-size-xl: 1.5rem; /**/
-    --font-size-xxl: 1.8rem; /**/
+    --font-size-xl: 1.5rem; 
+    --font-size-xxl: 1.8rem; 
     --font-size-xxxl: 2.8rem;
   }
 
@@ -825,7 +824,6 @@ textarea.form-user-info{
      .lightbox-content{
       max-width: 40%;
       height: 40%;
-      
     }
 
      .footer-section .section-content{
